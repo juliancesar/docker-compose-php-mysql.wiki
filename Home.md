@@ -1,3 +1,4 @@
+```
 # Adopt version 2 syntax:
 #   https://docs.docker.com/compose/compose-file/#/versioning
 version: '2'
@@ -44,3 +45,4 @@ services:
             MYSQL_DATABASE: project
             MYSQL_USER: project
             MYSQL_PASSWORD: project
+```
